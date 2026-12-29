@@ -1,0 +1,65 @@
+{
+  "target_repo": "metal",
+  "commit_sha": "67b613ac476a3be7776a6079ec76ccbfe6368944",
+  "certified": true,
+  "final_route": "🟢 ROUTE_TO_RELEASE",
+  "merkle_root_sha256": "d89f4e84b9de413cc0ec71ff7223daff4995523df1fff11507de8c3fd6c5cf92",
+  "total_duration_ms": 106.33,
+  "watchdog_budget_sec": 60.0,
+  "stages": [
+    {
+      "step": 1,
+      "station": "clean",
+      "status": "🟢 PASS",
+      "ms": 55.47,
+      "detail": "secrets=0, junk=0"
+    },
+    {
+      "step": 2,
+      "station": "open",
+      "status": "🟢 PASS",
+      "ms": 23.22,
+      "detail": "files=27, classes=5, funcs=24"
+    },
+    {
+      "step": 3,
+      "station": "manifest",
+      "status": "🟢 PASS",
+      "ms": 0.01,
+      "detail": "BOM=100.0%, third_party_deps=0"
+    },
+    {
+      "step": 4,
+      "station": "review",
+      "status": "🟢 PASS",
+      "ms": 0.3,
+      "detail": "bad_dirs=0, missing_scripts=0"
+    },
+    {
+      "step": 5,
+      "station": "testing",
+      "status": "🟢 PASS",
+      "ms": 25.05,
+      "detail": "py_errors=0, json_errors=0"
+    },
+    {
+      "step": 6,
+      "station": "verify",
+      "status": "🟢 CERTIFIED",
+      "ms": 0.0,
+      "detail": "All blocking gates passed"
+    },
+    {
+      "step": 7,
+      "station": "seal+switch",
+      "status": "🟢 ROUTE_TO_RELEASE",
+      "ms": 1.55,
+      "detail": "merkle=d89f4e84b9de413c..."
+    }
+  ],
+  "contract": "bodhi.pilot.v2",
+  "epoch": 1,
+  "timestamp": 1798506163,
+  "updated_utc": "2026-12-29 01:02 UTC",
+  "quantum_cid": "e9cd83430d522bd26c9afe2843c0c8c443f6fc9916605928431f87a4767b876d43367d2b96724b1f02140951b69ac229573d2cd378208223325bade4019588c0"
+}

@@ -1,45 +1,45 @@
 {
   "target_repo": "metal",
-  "commit_sha": "1955588457dabd2496abbdd35c14946f6e9c594f",
+  "commit_sha": "ab3c42348b610f999a0c8ea73eb4153c74cb90e6",
   "certified": true,
   "final_route": "🟢 ROUTE_TO_RELEASE",
-  "merkle_root_sha256": "c2ed7b596688a03e9c786a9ef1226650e4158d557a72b24f0d9d4c24570407aa",
-  "total_duration_ms": 73.6,
+  "merkle_root_sha256": "8aaecd2811c9a8718da0151bcfbe53beaf835e03cf827f1b4f9ddc0bd2c19cbb",
+  "total_duration_ms": 84.33,
   "watchdog_budget_sec": 60.0,
   "stages": [
     {
       "step": 1,
       "station": "clean",
       "status": "🟢 PASS",
-      "ms": 39.94,
+      "ms": 44.26,
       "detail": "secrets=0, junk=0"
     },
     {
       "step": 2,
       "station": "open",
       "status": "🟢 PASS",
-      "ms": 15.22,
+      "ms": 21.73,
       "detail": "files=27, classes=5, funcs=24"
     },
     {
       "step": 3,
       "station": "manifest",
       "status": "🟢 PASS",
-      "ms": 0.01,
+      "ms": 0.02,
       "detail": "BOM=100.0%, third_party_deps=0"
     },
     {
       "step": 4,
       "station": "review",
       "status": "🟢 PASS",
-      "ms": 0.2,
+      "ms": 0.22,
       "detail": "bad_dirs=0, missing_scripts=0"
     },
     {
       "step": 5,
       "station": "testing",
       "status": "🟢 PASS",
-      "ms": 16.73,
+      "ms": 16.56,
       "detail": "py_errors=0, json_errors=0"
     },
     {
@@ -53,13 +53,13 @@
       "step": 7,
       "station": "seal+switch",
       "status": "🟢 ROUTE_TO_RELEASE",
-      "ms": 1.06,
-      "detail": "merkle=c2ed7b596688a03e..."
+      "ms": 1.09,
+      "detail": "merkle=8aaecd2811c9a871..."
     }
   ],
   "contract": "bodhi.pilot.v2",
-  "epoch": 7,
-  "timestamp": 1798701030,
-  "updated_utc": "2026-12-31 07:10 UTC",
-  "quantum_cid": "6bec469722e6f6a15e85fdb5cad1b168d8d95698476eb5987fa7905223f7a70190a269fb80653b13e1f96213cccc4c9d8e3de27729bf9f5014ccbca991d4fa8d"
+  "epoch": 8,
+  "timestamp": 1798735250,
+  "updated_utc": "2026-12-31 16:40 UTC",
+  "quantum_cid": "d403f0c9b8cfdde544adfa3e7472130986d3cbf687a1e29d7975385d2bfbf37f0366b21db30b0914b6ec944e8e32265eeb667fc723f844857220bb58fb1b063f"
 }

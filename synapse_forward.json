@@ -1,11 +1,11 @@
 {
     "contract": "bodhi.pilot.v2",
     "identity": "100048777766367/pilot",
-    "epoch": 10,
-    "timestamp": 1798808826,
+    "epoch": 11,
+    "timestamp": 1798842336,
     "target_repo": "metal",
     "certified": true,
     "final_route": "🟢 ROUTE_TO_RELEASE",
-    "merkle_root_sha256": "1a0f2dc8468d5e5da2c5b9e1f1e653507b26674749d87b42b85946bff82e3c44",
-    "cid": "45c6afa3a3b03e4628b6223819343abc03670156b9201f5659e9fdc17bb0489920fbf5ae12027a480af7b0ac0dd1b3964da9cb97ab621112a288f873b014c062"
+    "merkle_root_sha256": "5f2fdfa4b0637423899a85f0ace459d25befd1444031d6451c66a05c48bfe21f",
+    "cid": "3a6afa213d130d10960e1a746eb51041e62107f558c5f41c31b88e2c42a37832c414e3b57dcc6a01fab6cd2f75999fba9643aef4b69b3f839ba6718f41a68b70"
 }

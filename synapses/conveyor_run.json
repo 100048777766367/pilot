@@ -1,24 +1,24 @@
 {
   "target_repo": "metal",
-  "commit_sha": "3d4238e4f2420cba112659d7281b6ccfed54b3ef",
+  "commit_sha": "7615cba224df8a5bc9d9109b86bcf92fe9268ab8",
   "certified": true,
   "final_route": "🟢 ROUTE_TO_RELEASE",
-  "merkle_root_sha256": "5f2fdfa4b0637423899a85f0ace459d25befd1444031d6451c66a05c48bfe21f",
-  "total_duration_ms": 118.87,
+  "merkle_root_sha256": "a6d56b720e30ae189484723e5f4db5107f17d15308936d75ceaa61127fdcdf79",
+  "total_duration_ms": 80.77,
   "watchdog_budget_sec": 60.0,
   "stages": [
     {
       "step": 1,
       "station": "clean",
       "status": "🟢 PASS",
-      "ms": 57.69,
+      "ms": 44.38,
       "detail": "secrets=0, junk=0"
     },
     {
       "step": 2,
       "station": "open",
       "status": "🟢 PASS",
-      "ms": 32.71,
+      "ms": 17.93,
       "detail": "files=27, classes=5, funcs=24"
     },
     {
@@ -32,14 +32,14 @@
       "step": 4,
       "station": "review",
       "status": "🟢 PASS",
-      "ms": 0.35,
+      "ms": 0.2,
       "detail": "bad_dirs=0, missing_scripts=0"
     },
     {
       "step": 5,
       "station": "testing",
       "status": "🟢 PASS",
-      "ms": 25.64,
+      "ms": 16.58,
       "detail": "py_errors=0, json_errors=0"
     },
     {
@@ -53,13 +53,13 @@
       "step": 7,
       "station": "seal+switch",
       "status": "🟢 ROUTE_TO_RELEASE",
-      "ms": 1.74,
-      "detail": "merkle=5f2fdfa4b0637423..."
+      "ms": 1.2,
+      "detail": "merkle=a6d56b720e30ae18..."
     }
   ],
   "contract": "bodhi.pilot.v2",
-  "epoch": 11,
-  "timestamp": 1798842336,
-  "updated_utc": "2027-01-01 22:25 UTC",
-  "quantum_cid": "3a6afa213d130d10960e1a746eb51041e62107f558c5f41c31b88e2c42a37832c414e3b57dcc6a01fab6cd2f75999fba9643aef4b69b3f839ba6718f41a68b70"
+  "epoch": 12,
+  "timestamp": 1798873136,
+  "updated_utc": "2027-01-02 06:58 UTC",
+  "quantum_cid": "e5413f87870dd4b3529fb42d9b36cee5d9142ad9d4a985d7253e79ed81f17f50e549f4d0e898b3b081556d875f1acb69bd80074ac82c5abb0d9345d3ab863420"
 }
